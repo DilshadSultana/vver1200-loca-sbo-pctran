@@ -30,9 +30,8 @@ Compare how break size and break location affect a loss of coolant accident (LOC
 PCTRAN is a simplified, lumped-parameter simulator. Only two break sizes and 300 s were simulated, and the results are not validated against a system code or plant data. They are for learning, not safety assessment.
 
 ## Authors
-Dilshad Sultana, Jyoti Prokash Mondal, Md Hasibul Hassan Joy, Sudipta Das, Hasibul Islam Shawon, Monzur Mahmud, Zannat-E-Afra Easmin Etu
+Dilshad Sultana, Jyoti Prokash Mondal, Md Hasibul Hassan Joy, Sudipta Das, Hasibul Islam Shawon, Monzur Mahmud
 
 Supervisors: Shohagh Hossain, Golam Sharoar Fahim
 
 ## My contribution
-_TODO: describe your own part (e.g. simulation runs, plotting, writing)._
