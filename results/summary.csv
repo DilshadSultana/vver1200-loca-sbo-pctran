@@ -1,0 +1,5 @@
+case,break_area_cm2,location,P_30s_bar,P_300s_bar,peak_SG_pressure_bar,peak_fuel_C,fuel_50s_C,peak_clad_C,RB_temp_plateau_C,melt_onset_s
+HL-1200,1200,hot,110.5,3.8,94.9,1800.8,396.3,613.1,129.7,
+CL-1200,1200,cold,105.9,3.6,87.3,1800.7,300.0,610.9,127.5,
+HL-12350,12350,hot,6.9,6.25,74.5,2226.7,1599.1,661.1,151.6,39
+CL-12350,12350,cold,6.6,5.95,76.2,2226.7,1621.4,650.3,149.3,35
