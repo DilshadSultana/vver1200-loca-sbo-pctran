@@ -35,3 +35,9 @@ Dilshad Sultana, Jyoti Prokash Mondal, Md Hasibul Hassan Joy, Sudipta Das, Hasib
 Supervisors: Shohagh Hossain, Golam Sharoar Fahim
 
 ## My contribution
+
+My contributions to this group project included:
+- Running the PCTRAN simulations for the assigned LOCA/SBO cases.
+- Preparing visualizations and generating graphs from the simulation results.
+- Writing the conclusion section of the project report.
+- Presenting the project work and findings to the course instructors.
